@@ -1,0 +1,17 @@
+Linear search :
+1. Check every element one by one from start until find the target value or reach the end.
+2. It works on unsorted data.
+
+CODE:
+n=int(input("Enter the number of elements:"))
+arr=[]
+for i in range(n):
+  num=int(input("Enter the element:"))
+  arr.append(num)
+target=int(input("Enter the value for searching:"))
+for i in range(len(arr)):
+  if arr[i]==target:
+      print("Element found at index",i)
+      break
+else:
+    print("Element not found")
