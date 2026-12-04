@@ -2,7 +2,21 @@ Linear search :
 1. Check every element one by one from start until find the target value or reach the end.
 2. It works on unsorted data.
 
+ALGORITHM FOR LINEAR SEARCH: 
+1. Start.
+2. Read the number of elements n.
+3. Read n elements into an array.
+4. Read the element to be searched (target).
+5. Repeat the following steps using a for loop from i = 0 to n-1:
+        . If arr[i] == target:
+              Display "Element found at index i".
+              Break the loop.
+6. If the loop completes without finding the element, display "Element not found".
+7. Stop.
+
+
 CODE:
+
 n=int(input("Enter the number of elements:"))
 arr=[]
 for i in range(n):
