@@ -1,0 +1,45 @@
+BINARY SEARCH :
+1. Binary search is a searching algorithm that repeatedly divides a sorted array into two halves to find the target element.
+2. It wprks on sorted array.
+
+Algorithm for Binary Search
+1. Start.
+2. Read the number of elements n.
+3. Read n elements into an array.
+4. Read the element to be searched (target).
+5. Initialize low = 0 and high = n - 1.
+6. Repeat the following steps using a for loop:
+    . Calculate the middle index: mid = (low + high) // 2.
+    . If arr[mid] == target: Display "Element found at index mid".
+           Stop the loop.
+    . Else if target < arr[mid]:
+          Set high = mid - 1.
+     . Else:
+          Set low = mid + 1.
+7. If the element is not found, display "Element not found".
+8. Stop.
+
+CODE:
+
+n=int(input("Enter the size of array:"))
+arr=[]
+for i in range(n):
+  num=int(input("Enter the element:"))
+  arr.append(num)
+target= int(input("ENter the target value:"))
+
+low=0
+high=len(arr)-1
+for i in range(n):
+  mid=(low+high)//2
+
+  if arr[mid]==target:
+    print("Element found at index",mid)
+    break
+  elif target<arr[mid]:
+    high=mid-1
+  else:
+    low=mid+1
+else:
+  print("Element not found")
+
