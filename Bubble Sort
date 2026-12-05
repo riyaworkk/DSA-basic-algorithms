@@ -1,0 +1,34 @@
+BUBBLE SORT :
+1. Bubble sort is a comparison based algorithm that repeatedly compares adjacent elements and swap them if they are in a wrong order.
+2. The largest gradually moves or "bubbles", to the end of the array after each pass.
+
+ALGORITHM (For Ascending order):
+
+Step 1: Start.
+Step 2: Input the number of elements n and the array arr.
+Step 3: Repeat Steps 4–6 for i = 0 to n-2.
+Step 4: Repeat Step 5 for j = 0 to n-i-2.
+Step 5: Compare adjacent elements:
+- If arr[j] > arr[j+1], swap the two elements.
+- Otherwise, move to the next pair.
+Step 6: Continue until all passes are completed.
+Step 7: Print the sorted array.
+Step 8: Stop.
+
+CODE:
+
+num=int(input("Enter the size of the array:"))
+arr=[]
+for i in range(num):
+    a=int(input("Enter the element:"))
+    arr.append(a)
+n = len(arr)
+
+for i in range(n - 1):
+    for j in range(n - 1 - i):
+        if arr[j] > arr[j + 1]:
+            temp = arr[j]
+            arr[j] = arr[j + 1]
+            arr[j + 1] = temp
+
+print("Sorted array:", arr)
