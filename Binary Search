@@ -21,6 +21,8 @@ Algorithm for Binary Search
 
 CODE:
 
+# METHOD 1:
+
 n=int(input("Enter the size of array:"))
 arr=[]
 for i in range(n):
@@ -43,3 +45,31 @@ for i in range(n):
 else:
   print("Element not found")
 
+# METHOD 2:
+
+n=int(input("Enter the size of array:"))
+arr=[]
+for i in range(n):
+  num=int(input("Enter the element:"))
+  arr.append(num)
+target=int(input("Enter the value for searching:"))
+low=0
+high=len(arr)-1
+
+for i in range(len(arr)):
+    mid=(low+high)//2
+    if arr[mid]==target:
+        print("Element found at index",mid)
+        break
+    elif arr[high]==target:
+        print("Element found at index",high)
+        break
+    elif arr[low]==target:
+        print("Element found at index",low)
+        break
+    elif arr[mid]<target:
+        low=mid+1
+    else:
+        high=mid-1
+else:
+    print("Element not found")
