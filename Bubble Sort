@@ -32,3 +32,30 @@ for i in range(n - 1):
             arr[j + 1] = temp
 
 print("Sorted array:", arr)
+
+CODE BY FUNCTION:
+
+def bubble_sort(arr, n):
+    i = 0
+    while i < n - 1:                 # number of passes
+        swapped = False
+        j = 0
+        while j < n - 1 - i:         # last i items are already sorted
+            if arr[j] > arr[j + 1]:
+                arr[j], arr[j + 1] = arr[j + 1], arr[j]
+                swapped = True
+            j += 1
+        if not swapped:              # no swaps = already sorted, stop early
+            break
+        i += 1
+    print("Sorted array:",arr)
+
+num=int(input("Enter the size of the array:"))
+arr=[]
+for k in range(num):
+  a=int(input("Enter the element:"))
+  arr.append(a)
+n=len(arr)
+
+
+bubble_sort(arr,n)
