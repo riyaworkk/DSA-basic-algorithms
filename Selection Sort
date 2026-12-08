@@ -1,0 +1,46 @@
+SELECTION SORT:
+
+1. Selection Sort is a sorting algorithm that repeatedly selects the smallest element from the unsorted part of an array and
+    places it at the correct position.
+2. In simple words:
+    . Find the smallest element.
+    . Put it at the beginning.
+    . Find the next smallest element.
+    . Put it in the second position.
+    . Continue until the entire array is sorted.
+
+
+ALGORITHM:
+
+Step 1: Start.
+Step 2: Input the size of the array num.
+Step 3: Input num elements into the array arr.
+Step 4: Repeat Steps 5–8 for i = 0 to num-2.
+Step 5: Set min_index = i.
+Step 6: Repeat Step 7 for j = i+1 to num-1.
+Step 7: If arr[j] < arr[min_index], then set min_index = j.
+Step 8: Swap arr[i] and arr[min_index] using a temporary variable:
+        temp = arr[i]
+        arr[i] = arr[min_index]
+        arr[min_index] = temp
+Step 9: Display the sorted array.
+Step 10: Stop.
+
+
+CODE:
+
+num=int(input("Enter the size of the array :"))
+arr=[]
+for k in range(num):
+    a=int(input("Enter the element:"))
+    arr.append(a)
+for i in range(len(arr)-1):
+    min_index=i
+    for j in range(i+1,num):
+        if arr[j]<arr[min_index]:
+            min_index=j
+    temp=arr[i]
+    arr[i]=arr[min_index]
+    arr[min_index]=temp
+    
+print("Sorted array:",arr)
